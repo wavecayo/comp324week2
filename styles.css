@@ -1,0 +1,186 @@
+:root {
+  --pink: #ff4d8d;
+  --pink-light: #ffe6ef;
+  --pink-border: #ffc2d6;
+  --text: #2a0f18;
+  --muted: #6b2a3a;
+  --bg: #fff7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  width: min(900px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  background: var(--pink);
+  color: white;
+  padding: 1.25rem 0;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-family: "Quicksand", Arial, Helvetica, sans-serif;
+}
+
+.site-nav {
+  background: white;
+  border-bottom: 1px solid var(--pink-border);
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 1.5rem 0 2rem;
+}
+
+h2,
+legend {
+  font-family: "Quicksand", Arial, Helvetica, sans-serif;
+}
+
+.lede {
+  margin-top: 0.25rem;
+  color: var(--muted);
+}
+
+form {
+  background: white;
+  border: 1px solid var(--pink-border);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+fieldset {
+  border: 1px solid var(--pink-border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: var(--pink);
+  font-weight: 700;
+}
+
+.field {
+  margin-bottom: 1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+label {
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid var(--pink-border);
+  background: var(--pink-light);
+}
+
+input[aria-invalid="true"] {
+  border-color: var(--pink);
+}
+
+.field-help {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.field-error {
+  margin: 0;
+  color: #b0003a;
+  font-size: 0.95rem;
+  min-height: 1.2em;
+}
+
+button {
+  padding: 0.65rem 0.9rem;
+  border: 0;
+  border-radius: 10px;
+  background: var(--pink);
+  color: white;
+  cursor: pointer;
+  font-family: "Quicksand", Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+.form-message {
+  margin-top: 0.9rem;
+  min-height: 1.2em;
+}
+
+.form-message.success {
+  color: #166534;
+}
+
+.form-message.error {
+  color: #b0003a;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 1rem 0;
+  text-align: center;
+  background: white;
+  border-top: 1px solid var(--pink-border);
+  color: var(--muted);
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: white;
+  color: var(--text);
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--pink);
+  border-radius: 10px;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: 10;
+}
+
+:focus-visible {
+  outline: 3px solid var(--pink);
+  outline-offset: 3px;
+}
